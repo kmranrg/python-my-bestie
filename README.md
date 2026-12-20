@@ -1,7 +1,8 @@
 # Python My Bestie: code
 
-This repository has the program files from **Python My Bestie: A
-Friendly, Hands-On Guide to Python for Complete Beginners** by [Kumar Anurag](https://kan.phd/).
+This repository has the chapter notebooks and program files from **Python My Bestie: A
+Friendly, Hands-On Guide to Python for Complete Beginners** (Second
+Edition) by Kumar Anurag.
 
 Every program is printed in full in the book. The best way to learn is
 to type them in yourself. Come here when a program won't run and you
@@ -41,7 +42,17 @@ chapter's files are in their own folder.
 | `ch36_project_report_mailer` | 36. Major Project: Student Report Mailer | `app.py`, `students.py`, `reports.py`, `mailer.py` |
 
 Chapters not listed here have short examples only. Type them in from
-the book, or try them in the interactive shell.
+the book, try them in the interactive shell, or open the chapter's
+notebook.
+
+## Chapter notebooks
+
+The `notebooks` folder has a Jupyter notebook for every chapter
+(`ch01_why_python.ipynb` to `ch38_where_next.ipynb`), with all of its
+examples and their output. Open them in VS Code (with the Jupyter
+extension), JupyterLab, or a hosted Jupyter service your school
+provides. The windows in Chapters 34–36 and the sockets in Chapter 32
+need Python installed on your own computer.
 
 ## Running a program
 
@@ -75,6 +86,9 @@ message.
 
 ## Licence
 
-The code in this repository is released under the MIT Licence (see
-`LICENSE`), so you can use it in your own programs. The book's text is
-not covered by this licence and remains © 2026 Kumar Anurag.
+The book's text, including the notebooks, is licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/):
+you may share and adapt it for non-commercial purposes, with credit,
+under the same licence. The program code is released under the MIT
+Licence (see `code/LICENSE`), so you can use it in your own programs.
+See `LICENSE` for the details and the suggested credit.
