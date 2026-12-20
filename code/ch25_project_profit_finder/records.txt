@@ -1,0 +1,29 @@
+Product: Noodles
+QuantitySold: 5
+CP: 12
+SP: 15
+
+Product: Potato Chips
+QuantitySold: 15
+CP: 8
+SP: 10
+
+Product: Namkeen
+QuantitySold: 29
+CP: 8
+SP: 10
+
+Product: Cola
+QuantitySold: 50
+CP: 12
+SP: 19
+
+Product: Chocolate
+QuantitySold: 12
+CP: 8
+SP: 10
+
+Product: Biscuits
+QuantitySold: 40
+CP: 20
+SP: 25

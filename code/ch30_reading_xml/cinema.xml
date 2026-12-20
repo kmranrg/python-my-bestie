@@ -1,0 +1,17 @@
+<collection about="City Cinema">
+    <movie screen="SCREEN 1">
+        <title>Monsoon Express</title>
+        <genre>Action</genre>
+        <duration unit="min">165</duration>
+    </movie>
+    <movie screen="SCREEN 2">
+        <title>Laugh Riot</title>
+        <genre>Comedy</genre>
+        <duration unit="min">130</duration>
+    </movie>
+    <movie screen="SCREEN 3">
+        <title>The Haunted Haveli</title>
+        <genre>Horror</genre>
+        <duration unit="min">105</duration>
+    </movie>
+</collection>
